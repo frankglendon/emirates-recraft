@@ -4,7 +4,7 @@
 <script>
 const next = new URL("https://frankglendon.github.io/emirates-recraft/" + "index.html");
 next.search = location.search;
-if (location.pathname.endsWith("/01/09520000000011/21/EK-RC-A380-2026-001") && !next.searchParams.has("tab")) {
+if (location.pathname.replace(/\/(index\.html)?$/, "").endsWith("/01/09520000000011/21/EK-RC-A380-2026-001") && !next.searchParams.has("tab")) {
   next.searchParams.set("tab","passport");
 }
 next.hash = location.hash;

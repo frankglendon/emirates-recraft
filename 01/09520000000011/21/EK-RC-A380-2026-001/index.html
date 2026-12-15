@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Emirates ReCraft</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+const next = new URL("https://frankglendon.github.io/emirates-recraft/" + "index.html");
+next.search = location.search;
+if (location.pathname.replace(/\/(index\.html)?$/, "").endsWith("/01/09520000000011/21/EK-RC-A380-2026-001") && !next.searchParams.has("tab")) {
+  next.searchParams.set("tab","passport");
+}
+next.hash = location.hash;
+location.replace(next.href);
+</script>
+<a href="https://frankglendon.github.io/emirates-recraft/">Open Emirates ReCraft</a></html>
